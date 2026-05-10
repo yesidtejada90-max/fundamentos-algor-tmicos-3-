@@ -30,11 +30,11 @@ print("El promedio es:", promedio)
 
 
 
-vector = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+numeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 
-vector[4] = 99
+numeros[4] = 99
 
-print("Vector actualizado:", vector)
+print(numeros)
 
 
 
