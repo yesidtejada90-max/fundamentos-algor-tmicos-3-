@@ -1,11 +1,11 @@
 
-nombres = ["daniela", "camila", "maria", "sofia", "valentina"]
+nombres = ["carlos", "cristian", "fredy", "valeria", "vsofia"]
 
 for nombre in nombres:
     print(f"nombres: {nombre}")
 
 
-nombres.remove("maria")
+nombres.remove("fredy")
 
 print(nombres)
 
@@ -14,7 +14,7 @@ print(nombres)
 notas = []
 
 for i in range(1, 8):
-    nota = input(f"Ingrese la nota {i}: ")
+    nota = input(f"ingrese notas {i}: ")
     notas.append(nota)
 
 notas = [float(n) for n in notas]
@@ -24,7 +24,7 @@ print(f"La nota mayor es: {mayor}")
 print(f"La nota menor es: {menor}")
 
 promedio = sum(notas) / len(notas)
-print("El promedio es:", promedio)
+print("su promedio es:", promedio)
 
 
 
